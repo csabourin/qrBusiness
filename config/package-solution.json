@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "qr-business-card-client-side-solution",
+    "id": "829e3000-2558-426f-8873-e00141e943f2",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Creates a vCard QR code from the signed-in user's directory profile."
+      },
+      "longDescription": {
+        "default": "SharePoint Framework web part that reads the signed-in user's Microsoft Entra ID profile with Microsoft Graph and renders a smartphone-friendly vCard QR code using QuickChart."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "qr-business-card Feature",
+        "description": "The feature that activates elements of the qr-business-card solution.",
+        "id": "86bb1bfd-4a9e-469f-a761-cb6402f712d8",
+        "version": "1.0.0.0"
+      }
+    ],
+    "webApiPermissionRequests": [
+      {
+        "resource": "Microsoft Graph",
+        "scope": "User.Read"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/qr-business-card.sppkg"
+  }
+}

@@ -1,0 +1,201 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.businessCardQr {
+  padding: 32px 24px;
+  text-align: center;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+  background: linear-gradient(145deg, #ffffff 0%, #eef6fb 100%);
+  border-radius: 8px;
+
+  &.teams {
+    font-family: $ms-font-family-fallbacks;
+  }
+}
+
+// ── QR code ──────────────────────────────────────────────────────────────────
+
+.qrContainer {
+  position: relative;
+  display: inline-block;
+}
+
+.qrCode {
+  display: block;
+  width: 300px;
+  height: 300px;
+}
+
+.qrLogo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+}
+
+// ── Text ─────────────────────────────────────────────────────────────────────
+
+.caption {
+  margin: 12px 0 0;
+  font-size: 12px;
+  color: "[theme:neutralSecondary, default: #605e5c]";
+}
+
+.eyebrow {
+  margin: 24px 0 0;
+  font-size: 28px;
+  font-weight: 400;
+  color: "[theme:neutralTertiary, default: #a19f9d]";
+}
+
+.name {
+  margin: 6px 0 0;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.meta {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: "[theme:neutralSecondary, default: #605e5c]";
+}
+
+// ── Contact rows ──────────────────────────────────────────────────────────────
+
+.contactList {
+  margin: 18px auto 0;
+  text-align: left;
+  display: inline-block;
+  min-width: 240px;
+  max-width: 100%;
+}
+
+.contactRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  transition: opacity 0.15s;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.rowDimmed {
+  opacity: 0.38;
+}
+
+.rowLabel {
+  min-width: 52px;
+  font-size: 13px;
+  font-weight: 600;
+  color: "[theme:neutralSecondary, default: #605e5c]";
+  flex-shrink: 0;
+}
+
+.rowValue {
+  flex: 1;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  min-width: 0;
+
+  a {
+    text-decoration: none;
+    color: "[theme:link, default:#03787c]";
+    color: var(--link);
+
+    &:hover {
+      text-decoration: underline;
+      color: "[theme:linkHovered, default: #014446]";
+      color: var(--linkHovered);
+    }
+  }
+}
+
+.rowToggle {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: "[theme:themePrimary, default: #0078d4]";
+}
+
+// ── Buttons ───────────────────────────────────────────────────────────────────
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+.primaryBtn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: "[theme:primaryButtonText, default: #ffffff]";
+  background: "[theme:primaryButtonBackground, default: #0078d4]";
+
+  &:hover {
+    background: "[theme:primaryButtonBackgroundHovered, default: #106ebe]";
+  }
+}
+
+.secondaryBtn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 16px;
+  border-radius: 4px;
+  border: 1px solid "[theme:themePrimary, default: #0078d4]";
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: "[theme:themePrimary, default: #0078d4]";
+  background: transparent;
+
+  &:hover {
+    background: "[theme:themeLighterAlt, default: #eff6fc]";
+  }
+}
+
+// ── Status / error ────────────────────────────────────────────────────────────
+
+.error {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: "[theme:errorText, default: #a4262c]";
+}
+
+.status {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: "[theme:neutralSecondary, default: #605e5c]";
+}
+
+// ── Responsive ────────────────────────────────────────────────────────────────
+
+@media (max-width: 480px) {
+  .qrCode {
+    width: calc(100vw - 48px);
+    height: calc(100vw - 48px);
+  }
+
+  .qrLogo {
+    width: 20%;
+    height: 20%;
+  }
+}
